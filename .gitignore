@@ -6,10 +6,8 @@ test-results/
 blob-report/
 .vite/
 *.log
-.env
-.env.*
 !.env.example
 .DS_Store
 .idea/
-.vscode/*
 !.vscode/extensions.json
+config.bat
